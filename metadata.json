@@ -1,0 +1,6 @@
+{
+  "name": "SCIENCE FIGHTERS – Đại chiến các nhà khoa học",
+  "description": "Game đối kháng 2D giữa 9 nhà khoa học vĩ đại nhất lịch sử với kỹ năng đặc trưng, hoạt ảnh ulti ngưng đọng thời gian và cân bằng công bằng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
